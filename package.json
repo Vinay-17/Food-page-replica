@@ -1,0 +1,31 @@
+{
+  "name": "res-app-replica",
+  "version": "1.0.0",
+  "description": "REACT-PROJECT",
+  "keywords": [
+    "vinay"
+  ],
+  "homepage": "https://github.com/Vinay-17/Food-page-replica#readme",
+  "bugs": {
+    "url": "https://github.com/Vinay-17/Food-page-replica/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinay-17/Food-page-replica.git"
+  },
+  "license": "ISC",
+  "author": "vinay veerapaneni",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
